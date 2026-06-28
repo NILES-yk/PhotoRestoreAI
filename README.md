@@ -44,8 +44,3 @@ models/weights/lama/big-lama/
 ```bash
 python app.py
 ```
-
-## 4. 说明
-
-- 缺少 LaMa 权重时，系统会自动回退到 OpenCV inpainting。
-- 如果你希望强制使用 LaMa，请确保权重文件已正确放置。
